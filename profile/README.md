@@ -17,7 +17,6 @@ Ecosystems the work has shipped in: Starknet · Yellow Network · Aztec · Zcash
 ## Shipped here
 
 <!-- Fill in as repos land in the org. One line each: what it is + one number. -->
-- [faucet-terminal](https://github.com/Giri-Aayush/faucet-terminal) · faucet CLI for Starknet and Ethereum Sepolia, 3,800+ npm downloads since launch
 - [speedrun-zcash](https://github.com/Giri-Aayush/speedrun-zcash) · learn Zcash by shipping real privacy apps, curriculum + Scaffold-ZEC starter kit
 - [zsnap](https://github.com/Giri-Aayush/zsnap) · bootstrap a fresh Zcash node from a verifiable state snapshot instead of syncing from genesis
 
