@@ -1,17 +1,16 @@
 # Jino Labs
 
-A protocol is only as real as the code someone else can build on. We build both
-halves: the infrastructure underneath, and the developer surface on top. Docs,
-SDKs, and AI integrations, written by the engineers who read the client source,
-published under your org and your licence.
+Deep protocol engineering. Ten engineers working below the interface, on nodes
+and network monitoring, bridges and wallet flows, indexers, contracts, and the
+cryptography underneath them. Code ships in your repo under your licence.
 
 **[jinolabs.xyz](https://jinolabs.xyz)** · [hello@jinolabs.xyz](mailto:hello@jinolabs.xyz)
 
 ## What we do
 
-- **Developer relations** · docs, guides, and integration support that answer the questions developers actually hit
-- **Developer tooling** · SDKs, CLIs, and test fixtures, published to npm and PyPI and kept semver'd
-- **Infrastructure** · clients, indexers, and the backends that stay up when real value moves
+- **Protocol infrastructure** · nodes, network crawlers, indexers, and the monitoring that tells you a node fell behind before your users do
+- **Privacy and cryptography** · shielded transactions, zero-knowledge rollups, threshold signing, and encrypted order matching
+- **Applications and integrations** · contracts, bridges, and wallets, plus the SDKs and docs other teams build on
 
 Ecosystems the work has shipped in: Starknet · Yellow Network · Aztec · Zcash · Ethereum
 
